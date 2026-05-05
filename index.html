@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mar O'Neill Advisory LLC</title>
+  <meta name="description" content="Mar O'Neill Advisory LLC — Your success is our business." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f1a2b;
+      --bg-accent: #14233a;
+      --ink: #f5f1ea;
+      --ink-muted: #b9b0a1;
+      --rule: rgba(245, 241, 234, 0.18);
+      --gold: #c9a96a;
+    }
+
+    html, body { height: 100%; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(ellipse at top, var(--bg-accent) 0%, var(--bg) 60%) no-repeat;
+      background-color: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      letter-spacing: 0.01em;
+    }
+
+    header, footer {
+      padding: 2rem clamp(1.5rem, 5vw, 4rem);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    header .mark {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem clamp(1.5rem, 5vw, 4rem);
+    }
+
+    .hero {
+      max-width: 760px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 2rem;
+    }
+
+    .eyebrow::before, .eyebrow::after {
+      content: "";
+      display: inline-block;
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+      vertical-align: middle;
+      margin: 0 0.85rem;
+      opacity: 0.7;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.05;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 .apostrophe { color: var(--gold); }
+
+    .slogan {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+      color: var(--ink-muted);
+      margin-bottom: 3rem;
+    }
+
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: var(--rule);
+      margin: 0 auto 2.25rem;
+    }
+
+    .notice {
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      line-height: 1.7;
+      max-width: 520px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      text-decoration: none;
+      padding: 0.85rem 1.6rem;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+
+    .contact:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(201, 169, 106, 0.04);
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      font-size: 0.7rem;
+    }
+
+    footer .copyright { letter-spacing: 0.1em; }
+
+    @media (max-width: 600px) {
+      header, footer { padding: 1.5rem; flex-direction: column; gap: 0.5rem; text-align: center; }
+      .eyebrow::before, .eyebrow::after { width: 18px; margin: 0 0.5rem; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hero > * { animation: rise 0.9s ease both; }
+      .hero > *:nth-child(2) { animation-delay: 0.08s; }
+      .hero > *:nth-child(3) { animation-delay: 0.16s; }
+      .hero > *:nth-child(4) { animation-delay: 0.24s; }
+      .hero > *:nth-child(5) { animation-delay: 0.32s; }
+      .hero > *:nth-child(6) { animation-delay: 0.40s; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="mark">Mar O&rsquo;Neill Advisory</span>
+    <span>Established 2026</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Advisory &middot; Strategy &middot; Operations</p>
+      <h1>Mar O<span class="apostrophe">&rsquo;</span>Neill Advisory<br />LLC</h1>
+      <p class="slogan">&ldquo;Your success is our business.&rdquo;</p>
+      <div class="divider"></div>
+      <p class="notice">
+        A new chapter is taking shape. Our full website is on its way &mdash;
+        in the meantime, we&rsquo;d be glad to hear from you directly.
+      </p>
+      <!-- TODO: replace placeholder email with your business contact address -->
+      <a class="contact" href="mailto:contact@maroneilladvisory.com">
+        Get in touch &rarr;
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <span class="copyright">&copy; 2026 Mar O&rsquo;Neill Advisory LLC</span>
+    <span>Site coming soon</span>
+  </footer>
+</body>
+</html>
